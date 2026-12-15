@@ -1,6 +1,6 @@
 # Hi, I'm Denis Bategeka
 
-I'm a web developer and digital communications professional in Kampala, Uganda. I build and maintain WordPress websites for the Congregation of Holy Cross, Province of East Africa, and other Catholic institutions.
+I'm a web developer and digital communications professional in Kampala, Uganda. I build and maintain websites for the Congregation of Holy Cross, Province of East Africa, and other Catholic institutions.
 
 ## Websites I work on
 - [Holy Cross East Africa](https://holycrosseafr.org)
@@ -13,4 +13,4 @@ I'm a web developer and digital communications professional in Kampala, Uganda. 
 - Final year project: detecting network intrusions with machine learning, comparing Random Forest and neural network models
 
 ## Tools
-WordPress, Elementor, HTML, CSS, Java
+Elementor, HTML, CSS, Java
