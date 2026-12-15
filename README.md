@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Denis Bategeka
 
-<!--
-**Denis-Bategeka/Denis-Bategeka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a web developer and digital communications professional in Kampala, Uganda. I build and maintain WordPress websites for the Congregation of Holy Cross, Province of East Africa, and other Catholic institutions.
 
-Here are some ideas to get you started:
+## Websites I work on
+- [Holy Cross East Africa](https://holycrosseafr.org)
+- [Holy Cross Lake View SSS](https://holycross-lakeview.sc.ug)
+- [Bishop Vincent McCauley](https://bp-vincentmccauley.org)
+- [Laudato Youth Initiative](https://laudato-youthinitiative.org)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Studying for a Bachelor of Computer Science at Victoria University Uganda
+- Final year project: detecting network intrusions with machine learning, comparing Random Forest and neural network models
+
+## Tools
+WordPress, Elementor, HTML, CSS, Java
