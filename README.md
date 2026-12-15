@@ -6,7 +6,7 @@ I'm a web developer and digital communications professional in Kampala, Uganda. 
 - [Holy Cross East Africa](https://holycrosseafr.org)
 - [Holy Cross Lake View SSS](https://holycross-lakeview.sc.ug)
 - [Bishop Vincent McCauley](https://bp-vincentmccauley.org)
-- [Laudato Youth Initiative](https://laudato-youthinitiative.org)
+- [Patrick Peyton Institute of Families in Africa](https://ppifa-pea.org)
 
 ## Currently
 - Studying for a Bachelor of Computer Science at Victoria University Uganda
